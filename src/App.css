@@ -1,0 +1,65 @@
+.app {
+  min-height: 100vh;
+  padding: 20px;
+  background: white;
+  color: black;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 15px 0;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.stats {
+  margin: 20px 0;
+  padding: 15px;
+  border: 1px solid gray;
+}
+
+.stat-card {
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid lightgray;
+}
+
+.employee-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 8px;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+.employee-row p {
+  margin: 5px 0;
+}
+
+.dark {
+  background: #222;
+  color: white;
+}
+
+.dark .employee-row,
+.dark .stat-card,
+.dark .stats {
+  border-color: white;
+}
+
